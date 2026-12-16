@@ -52,6 +52,11 @@ comparison operator ----
 if statment "if" having no curly bracket then the interpreter only run first statment takeing in A range and other codes compiler and interpereter 
 taking outside the code undertand 
 if called controll flow statement 
+============================================
+switch statement also a expressin in value 
+case ,break ,default ;
+switch statement also check value of the case and they see the this is equl to own value compqare if it is eqale then print just down statement print ,
+break; keyword use to terminate compiler or interperter .
 
 
 
