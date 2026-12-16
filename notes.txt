@@ -1,0 +1,92 @@
+////////////////////////Associative rule in java script:-////////////////////////////////////////////////
+                            /        \
+                        /  /           \
+                         /              \
+          Primitive Data Types       Non-Primitive Data Types
+        _____________|
+        |Number
+        |String
+        |Boolean
+        |	Undefined
+        |Null
+        |BigInt
+        |Symbol
+--------------------------------------------------------------------------------------------------------
+
+Associativity;- decides the direction in which operators are evaluated when they have the same precedence.
+
+,
+ Precedence, and
+  Associative Operators?
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+/////////////////////////////DIFFRENT NAMING CASES IN JAVA SCRIPT //////////////////////////
+                                              |
+             _________________________________|___________________________________
+            |      |             |             |                  |             |
+    camelCase    PascalCase    snake_case   UPPER_SNAKE_CASE      kebab-case   flatcase
+
+
+
+
+
+Constant - const:    Value never change 
+1) We not make variable name same as the const name .
+2) only data name use for value update .
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+console.log-----use for diplay /output  at console.
+
+post increament (a++)  :     use for print value of the variable and then increasement in updating memory .
+
+comparison operator ----
+
+# (==) itis only check value not check data type .
+(===) it is check value with  data type both.
+
+(!=)only give result  according to  value .
+(!==) value with data type give result .
+(!===) compare and result print 
+=====================================================================================================================
+
+if statment "if" having no curly bracket then the interpreter only run first statment takeing in A range and other codes compiler and interpereter 
+taking outside the code undertand 
+if called controll flow statement 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
