@@ -1,0 +1,34 @@
+6. While loop checks condition before execution.
+ prompt use for get input from user 
+
+TYPE CASTING IN JAVASCRIPT
+
+Type casting means converting one data type into another data type.
+
+Types of Type Conversion:
+
+1. Explicit Type Conversion:
+   Conversion done manually by the programmer.
+
+   Example:
+   let a = "50";
+   let b = Number(a);
+
+2. Implicit Type Conversion:
+   JavaScript automatically converts one data type into another.
+
+   Example:
+   let a = "10";
+   let b = a + 5;
+
+   Output: 105
+
+Important Functions:
+
+1. Number() - Converts into Number.
+2. String() - Converts into String.
+3. Boolean() - Converts into Boolean.
+4. parseInt() - Converts into Integer.
+5. parseFloat() - Converts into Decimal Number.
+
+while loop depent on a i . that when loop condition true .

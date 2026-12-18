@@ -1,0 +1,2 @@
+if java script inside any case value find  true and never find break 
+keyworfd then all case whrever  last the end where find break statement treate  as a true condition . 
